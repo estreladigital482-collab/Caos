@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ListChecks, Brain, AudioLines, Mic, ArrowUp, Home, Folder, User } from "lucide-react";
 import { Orb } from "@/components/Orb";
 import { ViewSwitcher } from "@/components/ViewSwitcher";
-import avatarImg from "@/assets/avatar.png";
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
