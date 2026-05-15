@@ -27,14 +27,9 @@ function MobileView() {
             <Orb className="h-9 w-9" />
             <h1 className="text-xl font-semibold tracking-tight">Caos</h1>
           </div>
-          <img
-            src={avatarImg}
-            alt="Profile"
-            width={36}
-            height={36}
-            loading="lazy"
-            className="h-9 w-9 rounded-full object-cover ring-1 ring-border"
-          />
+          <button className="grid h-9 w-9 place-items-center rounded-full border border-border bg-card/60 text-muted-foreground">
+            <User className="h-4 w-4" />
+          </button>
         </header>
 
         {/* Hero orb */}
@@ -65,14 +60,9 @@ function MobileView() {
                 Quero organizar meus projetos e criar um post.
               </div>
             </div>
-            <img
-              src={avatarImg}
-              alt="You"
-              width={36}
-              height={36}
-              loading="lazy"
-              className="h-9 w-9 rounded-full object-cover ring-1 ring-border"
-            />
+            <div className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-border bg-card/60 text-muted-foreground">
+              <User className="h-4 w-4" />
+            </div>
           </div>
         </section>
 
