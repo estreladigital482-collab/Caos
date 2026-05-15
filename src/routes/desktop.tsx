@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import { Orb } from "@/components/Orb";
 import { ViewSwitcher } from "@/components/ViewSwitcher";
-import avatarImg from "@/assets/avatar.png";
+import { User } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/desktop")({
@@ -96,14 +96,9 @@ function DesktopView() {
           <div className="flex-1" />
 
           <div className="m-3 flex items-center gap-3 rounded-xl border border-border bg-card/60 p-3">
-            <img
-              src={avatarImg}
-              alt="Founder"
-              width={40}
-              height={40}
-              loading="lazy"
-              className="h-10 w-10 rounded-full object-cover"
-            />
+            <div className="grid h-10 w-10 place-items-center rounded-full border border-border bg-background text-muted-foreground">
+              <User className="h-4 w-4" />
+            </div>
             <div className="min-w-0 flex-1">
               <div className="text-sm font-semibold">Founder</div>
               <div className="text-[11px] text-muted-foreground">Plano Caos Pro ✦</div>
@@ -163,14 +158,9 @@ function DesktopView() {
                     Quero criar um post para TikTok Shop e organizar meus salvos do Instagram.
                   </div>
                 </div>
-                <img
-                  src={avatarImg}
-                  alt="You"
-                  width={36}
-                  height={36}
-                  loading="lazy"
-                  className="h-9 w-9 rounded-full object-cover"
-                />
+                <div className="grid h-9 w-9 place-items-center rounded-full border border-border bg-card/60 text-muted-foreground">
+                  <User className="h-4 w-4" />
+                </div>
               </div>
 
               <div className="flex justify-center">
